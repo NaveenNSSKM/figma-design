@@ -1,0 +1,1886 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025 Year in Review</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;800;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #ffffff;
+            color: #333333;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .hero-banner {
+            width: 100%;
+            line-height: 0;
+            /* Remove potential gap below image */
+        }
+
+        .hero-banner img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .intro-section {
+            background-color: #ffffff;
+            padding: 80px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .intro-card {
+            background-color: #f5f7f9;
+            /* The light grey card color */
+            padding: 60px 80px;
+            border-radius: 4px;
+            max-width: 1000px;
+            width: 100%;
+        }
+
+        .intro-greeting {
+            color: #102242;
+            font-size: 1.6rem;
+            font-weight: 800;
+            margin-bottom: 25px;
+        }
+
+        .intro-text {
+            color: #4a5568;
+            font-size: 1.25rem;
+            font-weight: 400;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .intro-section {
+                padding: 40px 10px;
+            }
+
+            .intro-card {
+                padding: 40px 30px;
+            }
+
+            .intro-greeting {
+                font-size: 1.3rem;
+            }
+
+            .intro-text {
+                font-size: 1.1rem;
+            }
+        }
+
+        /* Section 2: CEO'S DESK */
+        .ceo-section {
+            background-color: #ffffff;
+            color: #1a2b3c;
+            padding: 80px 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ceo-inner {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .ceo-title {
+            color: #102242;
+            font-size: 1.8rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+
+        .ceo-greeting {
+            font-size: 1.15rem;
+            font-weight: 500;
+            color: #1a2b3c;
+            margin-bottom: 20px;
+        }
+
+        .ceo-body {
+            font-size: 1.1rem;
+            line-height: 1.75;
+            font-weight: 400;
+            color: #4a5568;
+            margin-bottom: 20px;
+        }
+
+        .ceo-body strong {
+            color: #1a2b3c;
+            font-weight: 700;
+        }
+
+        .ceo-signature {
+            margin-top: 40px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .ceo-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+            border: 3px solid #D6EBF2;
+        }
+
+        .ceo-sig-text .ceo-name {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #102242;
+            margin-bottom: 3px;
+        }
+
+        .ceo-sig-text .ceo-position {
+            font-size: 0.95rem;
+            color: #4a5568;
+        }
+
+        @media (max-width: 768px) {
+            .ceo-section {
+                padding: 60px 20px;
+            }
+
+            .ceo-title {
+                font-size: 1.4rem;
+            }
+        }
+
+        /* Section 4: What Changed */
+        .updates-section {
+            background-color: #D6EBF2;
+            /* Precise light blue from image */
+            padding: 100px 80px;
+            color: #1a2b3c;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Decorative Stripe Pattern Bottom-Right */
+        .updates-section::after {
+            content: "";
+            position: absolute;
+            bottom: -50px;
+            right: -50px;
+            width: 310px;
+            height: 310px;
+            background: repeating-linear-gradient(-45deg,
+                    rgba(159, 186, 206, 0.45) 0px,
+                    rgba(159, 186, 206, 0.45) 1px,
+                    transparent 1px,
+                    transparent 10px);
+            z-index: 1;
+            transform: rotate(10deg);
+        }
+
+        .bg-text-isolation {
+            position: absolute;
+            bottom: 40px;
+            right: 0px;
+            font-size: 8rem;
+            font-weight: 900;
+            color: rgba(159, 186, 206, 0.15);
+            z-index: 1;
+            pointer-events: none;
+            letter-spacing: -2px;
+        }
+
+        .updates-header {
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin-bottom: 80px;
+            align-items: start;
+        }
+
+        .updates-title {
+            font-size: 2.8rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            line-height: 1.1;
+            letter-spacing: 1px;
+        }
+
+        .updates-desc {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            color: #4a5568;
+        }
+
+        .product-card {
+            position: relative;
+            z-index: 2;
+            background-color: #ffffff;
+            border-radius: 8px;
+            display: flex;
+            align-items: stretch;
+            margin-bottom: 50px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .product-image {
+            flex: 0 0 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            position: relative;
+            z-index: 1;
+            background-color: transparent;
+        }
+
+        /* Shared slanted background properties */
+        .product-image::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background-color: #102242;
+            /* Default Dark Blue */
+        }
+
+        /* iMaintenance Specific Styles */
+        .card-imaintenance .product-image::before {
+            clip-path: polygon(0 0, 100% 0, 80% 100%, 0% 100%);
+
+        }
+
+        /* iPermit Specific Styles (Reversed) */
+        .card-ipermit .product-image::before {
+            clip-path: polygon(20% 0, 100% 0, 100% 100%, 0 100%);
+        }
+
+        /* SmartTrigger Specific Styles */
+        .card-smarttrigger .product-image::before {
+            clip-path: polygon(0 0, 100% 0, 80% 100%, 0% 100%);
+        }
+
+        .product-image img {
+            max-width: 90%;
+            max-height: 300px;
+            object-fit: contain;
+            filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.25));
+            z-index: 2;
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+
+        .product-info {
+            flex: 1;
+            padding: 60px 80px 60px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .product-card.reverse .product-info {
+            padding: 60px 40px 60px 80px;
+        }
+
+        .product-info h4 {
+            font-size: 2.2rem;
+            font-weight: 900;
+            /* Extra bold for premium feel */
+            margin-bottom: 15px;
+            color: #102242;
+        }
+
+        .product-info p {
+            font-size: 1.25rem;
+            line-height: 1.6;
+            color: #4a5568;
+            font-weight: 400;
+        }
+
+        /* Alternate Card Layout */
+        .product-card.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .updates-footer {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 800px;
+            margin: 80px auto 40px;
+        }
+
+        .updates-footer p {
+            font-size: 1.25rem;
+            line-height: 1.6;
+            color: #4a5568;
+            font-weight: 500;
+        }
+
+        .cta-container {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .cta-wrapper {
+            display: inline-block;
+            position: relative;
+            padding: 10px;
+        }
+
+        /* Corner accents for the button from Figma */
+        .cta-wrapper::before,
+        .cta-wrapper::after {
+            content: "";
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            border-color: white;
+            border-style: solid;
+            pointer-events: none;
+        }
+
+        .cta-wrapper::before {
+            top: 0;
+            left: 0;
+            border-width: 2px 0 0 2px;
+        }
+
+        .cta-wrapper::after {
+            bottom: 0;
+            right: 0;
+            border-width: 0 2px 2px 0;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: #1d3d5e;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 18px 50px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: #102242;
+            transform: scale(1.02);
+        }
+
+        @media (max-width: 768px) {
+            .updates-section {
+                padding: 60px 20px;
+            }
+
+            .updates-header {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .bg-text-isolation {
+                font-size: 4rem;
+            }
+
+            .product-card,
+            .product-card.reverse {
+                flex-direction: column;
+            }
+
+            .product-image {
+                flex: none;
+                width: 100%;
+                height: 250px;
+                clip-path: none !important;
+                margin: 0 !important;
+            }
+
+            .product-info {
+                padding: 40px 20px;
+            }
+        }
+
+        /* Customers Section */
+        .customers-section {
+            background-color: #ffffff;
+            margin-bottom: 40px;
+            border-bottom: 1px solid #e8edf2;
+        }
+
+        .customers-heading {
+            margin-bottom: 36px;
+            padding: 60px 80px;
+        }
+
+        .customers-heading span {
+            display: block;
+            font-size: 1rem;
+            font-weight: 500;
+            color: #4a5568;
+            margin-bottom: 4px;
+        }
+
+        .customers-heading h2 {
+            font-size: 2.4rem;
+            font-weight: 900;
+            color: #102242;
+            line-height: 1.1;
+        }
+
+        .customers-logos {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: nowrap;
+            background-color: #D9D9D9;
+            width: 100%;
+            padding: 22px 48px;
+            box-sizing: border-box;
+        }
+
+        .customers-logos img {
+            height: 36px;
+            width: auto;
+            object-fit: contain;
+            filter: grayscale(0%);
+            opacity: 0.85;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+
+        .customers-logos img:hover {
+            opacity: 1;
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            .customers-section {
+                padding: 40px 0;
+            }
+
+            .customers-logos {
+                overflow-x: auto;
+                padding: 18px 24px;
+                gap: 24px;
+                justify-content: flex-start;
+            }
+
+            .customers-logos img {
+                height: 26px;
+                flex-shrink: 0;
+            }
+        }
+
+        /* Section 5: Industry Event Spotlight */
+        .events-section {
+            background-color: #ffffff;
+            padding: 100px 80px;
+            color: #1a2b3c;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .events-section::before {
+            content: "";
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 250px;
+            height: 250px;
+            background: repeating-linear-gradient(-45deg,
+                    rgba(159, 186, 206, 0.4) 0px,
+                    rgba(159, 186, 206, 0.4) 1px,
+                    transparent 1px,
+                    transparent 10px);
+            z-index: 1;
+            transform: rotate(10deg);
+        }
+
+        .events-title {
+            text-align: center;
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: #1a2b3c;
+            margin-bottom: 80px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .event-block {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 60px;
+            align-items: center;
+            margin-bottom: 100px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .event-block.reverse {
+            grid-template-columns: 1.2fr 1fr;
+        }
+
+        .event-image {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .event-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .event-info h4 {
+            font-size: 1.6rem;
+            font-weight: 800;
+            line-height: 1.3;
+            margin-bottom: 25px;
+            color: #102242;
+        }
+
+        .event-info p {
+            font-size: 1.15rem;
+            line-height: 1.6;
+            color: #4a5568;
+        }
+
+        /* Special styling for Indorama block text */
+        .event-block.reverse .event-info {
+            padding: 20px;
+
+            border-radius: 4px;
+        }
+
+        @media (max-width: 992px) {
+
+            .event-block,
+            .event-block.reverse {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+
+            .events-section {
+                padding: 60px 20px;
+            }
+
+            .event-block.reverse .event-info {
+                padding: 0;
+                border: none;
+            }
+        }
+
+        /* Section 6: Webinar Section */
+        .webinar-section {
+            background-color: #D6EBF2;
+            /* Light blue background */
+            padding: 100px 80px;
+            color: #1a2b3c;
+            text-align: left;
+        }
+
+        .webinar-title {
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 40px;
+            color: #1a2b3c;
+        }
+
+        .webinar-subtitle {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #1a2b3c;
+        }
+
+        .webinar-text {
+            font-size: 1.15rem;
+            line-height: 1.6;
+            color: #4a5568;
+            max-width: 900px;
+            margin-bottom: 40px;
+        }
+
+        .webinar-image-container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 60px auto 0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            position: relative;
+        }
+
+        .webinar-image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .webinar-image-container .webinar-play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            height: auto;
+            z-index: 5;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .webinar-image-container .webinar-play-btn:hover {
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+
+        @media (max-width: 768px) {
+            .webinar-section {
+                padding: 60px 20px;
+            }
+
+            .webinar-title {
+                font-size: 2rem;
+            }
+
+            .webinar-subtitle {
+                font-size: 1.3rem;
+            }
+        }
+
+        /* Section 7: Report Section */
+        .report-section {
+            background-color: #ffffff;
+            padding: 100px 80px;
+            color: #1a2b3c;
+        }
+
+        .report-header {
+            max-width: 1000px;
+            margin-bottom: 60px;
+        }
+
+        .report-title {
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            color: #1a2b3c;
+        }
+
+        .report-subtitle {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 30px;
+            color: #4a5568;
+        }
+
+        .report-intro {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            color: #4a5568;
+        }
+
+        .report-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 60px;
+            align-items: center;
+            max-width: 1200px;
+        }
+
+        .report-image {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .report-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .report-details {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .report-body {
+            font-size: 1.2rem;
+            line-height: 1.7;
+            color: #4a5568;
+        }
+
+        @media (max-width: 992px) {
+            .report-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .report-section {
+                padding: 60px 20px;
+            }
+
+            .report-title {
+                font-size: 2.2rem;
+            }
+        }
+
+        /* Section 8: Calculator Section */
+        .calc-section {
+            
+            padding: 100px 80px;
+            color: #1a2b3c;
+        }
+
+        .calc-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 80px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .calc-info h2 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 5px;
+        }
+
+        .calc-info h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 40px;
+            color: #4a5568;
+        }
+
+        .calc-body {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            color: #4a5568;
+            margin-bottom: 25px;
+        }
+
+        .calc-image {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .calc-image img {
+            width: 100%;
+            height: 440px;
+           
+            display: block;
+        }
+
+        @media (max-width: 992px) {
+            .calc-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .calc-section {
+                padding: 60px 20px;
+            }
+        }
+
+        /* Section 9: Outlook Section */
+        .outlook-section {
+            background-color: #102242;
+            color: #ffffff;
+            padding: 100px 40px;
+            text-align: center;
+            position: relative;
+            background-image: radial-gradient(circle, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+            background-size: 30px 30px;
+            /* Precise dot pattern grid */
+        }
+
+        .outlook-container {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .outlook-title {
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 30px;
+            letter-spacing: -0.5px;
+        }
+
+        .outlook-text {
+            font-size: 1.25rem;
+            line-height: 1.6;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        .outlook-signature {
+            font-size: 1.3rem;
+            font-weight: 500;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 768px) {
+            .outlook-section {
+                padding: 80px 20px;
+            }
+
+            .outlook-title {
+                font-size: 2rem;
+            }
+
+            .outlook-text {
+                font-size: 1.1rem;
+            }
+        }
+
+
+        .product-card {
+            background: #fff;
+            border-radius: 12px;
+            display: flex;
+            align-items: stretch;
+            margin-bottom: 60px;
+            overflow: visible;
+            /* allow overlap */
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+            transition: 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .product-image {
+            flex: 0 0 50%;
+            display: flex;
+            align-items: flex-start;
+            /* align top */
+            justify-content: center;
+            padding: 60px 40px 0 40px;
+            position: relative;
+            overflow: visible;
+        }
+
+        /* Slanted Background */
+        .product-image::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #102242;
+            clip-path: polygon(0 0, 100% 0, 80% 100%, 0% 100%);
+            z-index: -1;
+        }
+
+        /* PHONE IMAGE OVERLAP STYLE */
+        .card-imaintenance .product-image img {
+
+            object-fit: contain;
+            filter: drop-shadow(0 30px 50px rgba(0, 0, 0, 0.35));
+            position: relative;
+            top: -100px;
+            /* 👈 overlap control */
+            transition: 0.4s ease;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+
+        .product-info {
+            flex: 1;
+            padding: 60px 80px 60px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .product-info h4 {
+            font-size: 2.2rem;
+            font-weight: 900;
+            margin-bottom: 15px;
+            color: #102242;
+        }
+
+        .product-info p {
+            font-size: 1.25rem;
+            line-height: 1.6;
+            color: #4a5568;
+        }
+
+        /* ============================= */
+        /* RESPONSIVE */
+        /* ============================= */
+
+        @media (max-width: 992px) {
+            .updates-section {
+                padding: 60px 20px;
+            }
+
+            .product-card {
+                flex-direction: column;
+            }
+
+            .product-image {
+                height: 300px;
+                padding-top: 40px;
+            }
+
+            .card-imaintenance .product-image img {
+                top: -70px;
+                max-height: 260px;
+            }
+
+            .product-info {
+                padding: 40px 25px;
+            }
+        }
+
+        /* ============================= */
+        /* INNOVATIONS ALTERNATE SECTION */
+        /* ============================= */
+        .innovations-section {
+            background-color: #0d1e36;
+            background-image: radial-gradient(circle, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+            background-size: 28px 28px;
+            color: #ffffff;
+            padding: 100px 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .innovations-top {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 60px;
+            align-items: start;
+            margin-bottom: 80px;
+        }
+
+        .innovations-number {
+            font-size: 11rem;
+            font-weight: 900;
+            line-height: 1;
+            color: transparent;
+            -webkit-text-stroke: 2px rgba(255, 255, 255, 0.15);
+            letter-spacing: -4px;
+            user-select: none;
+        }
+
+        .innovations-header h2 {
+            font-size: 2.6rem;
+            font-weight: 900;
+            line-height: 1.15;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+
+        .innovations-header p {
+            font-size: 1.15rem;
+            line-height: 1.7;
+            color: rgba(255, 255, 255, 0.7);
+            max-width: 700px;
+        }
+
+        /* Alternating innovation rows */
+        .inno-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+            align-items: stretch;
+            margin-bottom: 2px;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .inno-row.reverse {
+            direction: rtl;
+        }
+
+        .inno-row.reverse>* {
+            direction: ltr;
+        }
+
+        .inno-icon-panel {
+            background-color: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 40px;
+            position: relative;
+        }
+
+        .inno-icon-panel .glow {
+            position: absolute;
+            width: 180px;
+            height: 180px;
+            opacity: 0.35;
+            pointer-events: none;
+        }
+
+        .inno-icon-panel img.icon {
+            width: 72px;
+            height: 72px;
+            object-fit: contain;
+            position: relative;
+            z-index: 2;
+            filter: brightness(0) invert(1);
+        }
+
+        .inno-text-panel {
+            background-color: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 50px 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .inno-text-panel h4 {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 16px;
+            line-height: 1.3;
+        }
+
+        .inno-text-panel p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: rgba(255, 255, 255, 0.65);
+        }
+
+        .innovations-footer {
+            text-align: center;
+            margin-top: 70px;
+        }
+
+        .innovations-footer p {
+            font-size: 1.15rem;
+            color: rgba(255, 255, 255, 0.65);
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.7;
+        }
+
+
+        /* ============================= */
+        /* INNOVATIONS SECTION - EXACT   */
+        /* ============================= */
+        .innovations-section {
+            background-color: #0d1e36;
+            background-image: radial-gradient(circle, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+            background-size: 28px 28px;
+            color: #ffffff;
+            padding: 80px 60px 60px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* --- TOP HEADER: 3 columns --- */
+        .inno-header {
+            display: grid;
+            grid-template-columns: 140px 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .inno-big-number {
+            font-size: 9rem;
+            font-weight: 900;
+            line-height: 1;
+            color: #ffffff;
+            letter-spacing: -4px;
+            user-select: none;
+        }
+
+        .inno-title {
+            font-size: 2rem;
+            font-weight: 900;
+            line-height: 1.2;
+            color: #ffffff;
+        }
+
+        .inno-desc {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: rgba(255, 255, 255, 0.75);
+        }
+
+        /* --- MAIN LAYOUT: left col | bulb | right col --- */
+        .inno-layout {
+            display: grid;
+            grid-template-columns: 1fr 280px 1fr;
+            gap: 30px;
+            align-items: stretch;
+        }
+
+        .inno-col-left,
+        .inno-col-right {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            padding-bottom: 20px;
+            align-items: flex-start;
+            /* Align cards to left to match Icon 1 & 3 positions */
+            padding-left: 20px;
+            /* Match icon overlay padding offset */
+        }
+
+        /* Icons sit at the bottom of each side column */
+        .inno-col-icons {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding-top: 20px;
+            margin-top: auto;
+        }
+
+        .inno-card {
+            background: rgba(255, 255, 255, 0.05);
+            /* slightly lighter for visibility */
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            max-width: 400px;
+            /* Constrain width for alignment */
+            width: 100%;
+        }
+
+        .inno-card h4 {
+            font-size: 0.95rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+
+        .inno-card p {
+            font-size: 0.88rem;
+            line-height: 1.65;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        /* Arrow connectors on cards */
+        .inno-card-left-wrap,
+        .inno-card-right-wrap {
+            position: relative;
+        }
+
+        /* Center lightbulb */
+        .inno-bulb {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            padding-top: 20px;
+        }
+
+        .inno-bulb-img {
+            width: 200px;
+            height: auto;
+            object-fit: contain;
+            filter: drop-shadow(0 0 40px rgba(255, 220, 50, 0.4));
+            display: block;
+        }
+
+        /* Full-width wire + icons row */
+        .inno-wire-row {
+            position: relative;
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .inno-connector {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: fill;
+            margin-left: 22px;
+        }
+
+        /* Icons overlaid on the wire */
+        .inno-icons-overlay {
+            position: absolute;
+            top: 72%;
+            left: 0;
+            right: 0;
+            transform: translateY(-50%);
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 0 30px;
+        }
+
+        .inno-col-icons {
+            display: none;
+        }
+
+        /* Each icon badge: up arrow + circle + down arrow stacked */
+        /* Badge container: circle is centered, arrows are absolute */
+        .inno-icon-badge {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 70px;
+            height: 70px;
+        }
+
+        /* Arrows positioned absolutely relative to the badge */
+        .inno-arrow {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 26px;
+            height: auto;
+            opacity: 0.75;
+        }
+
+        .inno-arrow-up {
+            top: -34px;
+        }
+
+        .inno-arrow-down {
+            bottom: -34px;
+        }
+
+
+        .inno-icon-circle {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: white;
+            border: 1.5px solid rgba(255, 255, 255, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .inno-icon-circle img {
+            width: 50px;
+            height: 50px;
+            object-fit: contain;
+        }
+
+        /* Description text blocks aligned to icon columns */
+        .inno-bottom-descriptions {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            padding: 0 30px;
+            margin-top: 40px;
+            width: 100%;
+            position: relative;
+        }
+
+        .inno-desc-col {
+            width: 70px;
+            /* Same base width as icon badge for alignment */
+            display: flex;
+            justify-content: center;
+            position: relative;
+        }
+
+        .inno-desc-text {
+            width: 340px;
+            /* Text block width */
+            text-align: left;
+            color: white;
+            flex-shrink: 0;
+        }
+
+        .inno-desc-text h4 {
+            font-size: 1.1rem;
+            line-height: 1.4;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: white;
+        }
+
+        .inno-desc-text p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 14px;
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        /* Adjust footer spacing */
+        .inno-footer {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .inno-footer p {
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 30px;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.7;
+        }
+
+        /* Customers Section */
+        .customers-section {
+            padding: 0;
+            background-color: white;
+            /* Light theme base */
+            text-align: left;
+        }
+
+        .customers-heading {
+            padding: 60px 0%;
+            /* Left align with some padding */
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .customers-heading span {
+            display: block;
+            font-size: 1.5rem;
+            /* "From our" size */
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 5px;
+            letter-spacing: normal;
+            text-transform: none;
+        }
+
+        .customers-heading h2 {
+            font-size: 4rem;
+            /* "Customers" size */
+            font-weight: 800;
+            color: #1a2b3c;
+            /* Dark blue/black */
+            margin: 0;
+            line-height: 1.1;
+        }
+
+        /* Logo Strip */
+        .customers-logos {
+            background-color: #f0f2f5;
+            /* Light gray strip */
+            padding: 40px 5%;
+            display: flex;
+            justify-content: space-between;
+            /* Spread evenly */
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .customers-logos img {
+            max-width: 140px;
+            height: auto;
+            opacity: 1;
+            /* Full visibility */
+            filter: none;
+            /* Original colors */
+            transition: transform 0.3s ease;
+        }
+
+        .customers-logos img:hover {
+            transform: scale(1.05);
+        }
+
+        /* --- RESPONSIVE STYLES --- */
+        /* Combined Tablet & Mobile logic (max-width: 1024px) */
+        @media (max-width: 1024px) {
+            .innovations-section {
+                padding: 60px 20px;
+            }
+
+            /* Header stack */
+            .inno-header {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                text-align: center;
+            }
+
+            .inno-desc {
+                max-width: 100%;
+            }
+
+            /* Main innovations layout stack */
+            .inno-layout {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 30px;
+                margin-top: 30px !important;
+                /* Override inline style */
+            }
+
+            /* Reorder for Top Layout: Left Card -> Right Card -> Bulb */
+            .inno-col-left {
+                width: 100%;
+                align-items: center;
+                padding: 0;
+                text-align: center;
+                order: 1;
+                /* First */
+            }
+
+            .inno-col-right {
+                width: 100%;
+                align-items: center;
+                padding: 0;
+                text-align: center;
+                order: 2;
+                /* Second */
+            }
+
+            .inno-bulb {
+                order: 3;
+                /* Third (Bottom of the group) */
+                margin: 20px 0;
+            }
+
+            .inno-card {
+                max-width: 100%;
+                text-align: center;
+            }
+
+            /* Show complex wire row on mobile, scaled down */
+            .inno-wire-row {
+                display: block;
+                width: 100%;
+                overflow-x: visible;
+                /* Try to fit, allow overlap if needed */
+                margin: 20px 0;
+            }
+
+            /* Scale down icons for mobile */
+            .inno-icon-badge {
+                width: 50px;
+                height: 50px;
+            }
+
+            .inno-icon-circle {
+                width: 50px;
+                height: 50px;
+            }
+
+            .inno-icon-circle img {
+                width: 30px;
+                height: 30px;
+            }
+
+            .inno-arrow {
+                width: 20px;
+            }
+
+            .inno-arrow-up {
+                top: -24px;
+            }
+
+            .inno-arrow-down {
+                bottom: -24px;
+            }
+
+            .inno-icons-overlay {
+                padding: 0 5px;
+                /* Reduce padding to fit icons */
+            }
+
+            /* Hide empty placeholder bulb in bottom layout */
+            /* Using :empty if possible, or general sibling logic */
+            .inno-bulb:empty {
+                display: none;
+            }
+
+            /* Customers adjustments */
+            .customers-heading h2 {
+                font-size: 2.5rem;
+            }
+
+            .customers-logos img {
+                max-width: 100px;
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <header class="hero-banner">
+            <img src="First.png" alt="2025 Year in Review">
+        </header>
+
+
+
+        <section class="ceo-section">
+            <div class="ceo-inner">
+                <h3 class="ceo-title">CEO'S DESK</h3>
+                <p class="ceo-greeting">Hello, &lt;first name&gt;!</p>
+                <p class="ceo-body">
+                    2025 reinforced an important lesson: lasting operational improvement happens where work
+                    happens, on the frontline.
+                </p>
+                <p class="ceo-body">
+                    As we step into 2026, our direction remains clear: deliver demonstrable value through disciplined
+                    frontline execution. That means real cost take-out, stronger reliability, reduced contractor
+                    dependency, and measurable operational impact, not pilots, not experiments, but execution that
+                    shows up in EBITDA.
+                </p>
+                <p class="ceo-body">
+                    Our commitment to customers is simple: convert frontline data into consistent, governed outcomes
+                    under sustained cost pressure. As we look ahead, I'm also proud to share a meaningful milestone.
+                    <strong>Frost &amp; Sullivan has independently evaluated vendors in the Global Augmented Connected
+                        Worker – End-to-End Platforms category and informed us that Innovapptive has been selected
+                        as their Company of the Year.</strong>
+                </p>
+                <p class="ceo-body">
+                    We look forward to building on this momentum together in 2026, with humility, focus,
+                    and continued partnership.
+                </p>
+                <div class="ceo-signature">
+                    <img src="section-2.png" alt="Sundeep Ravande" class="ceo-avatar">
+                    <div class="ceo-sig-text">
+                        <p class="ceo-name">Sundeep Ravande</p>
+                        <p class="ceo-position">Founder &amp; CEO</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Innovations Section - Exact Layout -->
+        <section class="innovations-section">
+
+            <!-- TOP: 3-column header -->
+            <div class="inno-header">
+                <div class="inno-big-number">4</div>
+                <div class="inno-title">Innovations<br>That Deliver<br>Measurable<br>Cost Take-Out</div>
+                <div class="inno-desc">Entering 2026, product progress has been anchored in one goal: tightening
+                    execution where delays, rework, and safety risk actually occur. These updates reflect focused
+                    investments in speed, readiness, and coordinated action on the frontline.</div>
+            </div>
+
+            <!-- CARDS + BULB GRID -->
+            <div class="inno-layout">
+
+                <!-- LEFT COLUMN: card only -->
+                <div class="inno-col-left">
+                    <div class="inno-card">
+                        <h4>Innovapptive now deploys 15+ industrial AI co-workers for safer and smarter frontline
+                            operations, across maintenance, operations, safety, and warehouse workflows.</h4>
+                        <p>These agents convert plant signals, work history, and frontline inputs into prioritized,
+                            contextual actions, reducing administrative friction, accelerating decisions, and helping
+                            teams execute with consistency under cost pressure.</p>
+                    </div>
+                </div>
+
+                <!-- CENTER COLUMN: bulb only -->
+                <div class="inno-bulb">
+                    <img src="Group 4.png" alt="Innovation lightbulb" class="inno-bulb-img">
+                </div>
+
+                <!-- RIGHT COLUMN: card only -->
+                <div class="inno-col-right">
+                    <div class="inno-card">
+                        <h4>Zero safety incidents, faster, more reliable execution, and savings of up to $1M in
+                            compliance fines per site.</h4>
+                        <p>That's what our customers are getting with iPermit, our new AI-powered safety permits module.
+                            It combines permits, safety analysis, and isolation management in one place, automatically
+                            suggesting and pre-filling forms to cut human error and speed up approvals.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CONNECTOR WIRE + ICONS (full width) -->
+            <div class="inno-wire-row">
+                <img src="Group (1).png" alt="connector wire" class="inno-connector">
+                <div class="inno-icons-overlay">
+                    <!-- Badge 1: UP arrow only -->
+                    <div class="inno-icon-badge">
+                        <img src="up.png" alt="up arrow" class="inno-arrow inno-arrow-up">
+                        <div class="inno-icon-circle">
+                            <img src="section-3-logo-3.png" alt="Icon 1">
+                        </div>
+                    </div>
+                    <!-- Badge 2: DOWN arrow only -->
+                    <div class="inno-icon-badge">
+                        <div class="inno-icon-circle">
+                            <img src="section-3-logo-1.png" alt="Icon 2">
+                        </div>
+                        <img src="down.png" alt="down arrow" class="inno-arrow inno-arrow-down">
+                    </div>
+                    <!-- Badge 3: UP arrow only -->
+                    <div class="inno-icon-badge">
+                        <img src="up.png" alt="up arrow" class="inno-arrow inno-arrow-up">
+                        <div class="inno-icon-circle">
+                            <img src="section-3-logo-2.png" alt="Icon 3">
+                        </div>
+                    </div>
+                    <!-- Badge 4: DOWN arrow only -->
+                    <div class="inno-icon-badge">
+                        <div class="inno-icon-circle">
+                            <img src="section-3-logo-3.png" alt="Icon 4">
+                        </div>
+                        <img src="down.png" alt="down arrow" class="inno-arrow inno-arrow-down">
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARDS + BULB GRID -->
+            <div class="inno-layout" style="margin-top: 90px;">
+
+                <!-- LEFT COLUMN: card only -->
+                <div class="inno-col-left">
+                    <div class="inno-card">
+                        <h4>Eliminating hidden inefficiencies for frontline workers</h4>
+                        <p>iMaintenance, the new and enhanced evolution of our legacy work order solution, helped a
+                            customer optimize wrench time and frontline productivity. They reduced contractor headcount
+                            by 28%, cut overtime from 24% to 10%, and are saving nearly $29M in a year.</p>
+                    </div>
+                </div>
+
+                <!-- CENTER COLUMN: bulb only -->
+                <div class="inno-bulb">
+
+                </div>
+
+                <!-- RIGHT COLUMN: card only -->
+                <div class="inno-col-right">
+                    <div class="inno-card">
+                        <h4>Closing the loop from prediction to execution, instantly</h4>
+                        <p>$12M+ in cost avoidance. Up to 50% reduction in machine downtime. That's how much value you
+                            achieve when reliability predictions translate into frontline action, fast.</p>
+                        <p>Our latest product, SmartTrigger™, bridges OT signals to rule-driven frontline action
+                            (inspections, escalations, corrective actions, or work orders) in real time, then syncs
+                            outcomes back to your ERP and historian for traceability and governed closure. With this
+                            solution, you are one step closer to the vision of fully connected work execution, where
+                            assets, systems, and people operate in perfect sync.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- FOOTER CTA -->
+            <div class="inno-footer">
+
+                <div class="cta-container">
+                    <div class="cta-wrapper">
+                        <a href="#" class="cta-button" style="background:#ffffff; color:#102242;">Explore Updates</a>
+                    </div>
+
+                    <p>These capabilities were not just built&mdash;they were discussed, tested, and challenged
+                        alongside
+                        industry peers facing similar operational realities.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Customers Section -->
+        <section class="customers-section">
+            <div class="customers-heading">
+                <span>From our</span>
+                <h2>Customers</h2>
+            </div>
+            <div class="customers-logos">
+                <img src="image 9.png" alt="Kimberly-Clark">
+                <img src="image 10.png" alt="Scotts MiracleGro">
+                <img src="image 11.png" alt="HUNTSMAN">
+                <img src="image 21.png" alt="JKcement">
+                <img src="hexion.png" alt="hexion">
+                <img src="image 13.png" alt="nyrstar">
+            </div>
+        </section>
+
+        <!-- Section 5: Industry Event Spotlight -->
+        <section class="events-section">
+           
+
+            <div class="event-block">
+                <div class="event-image">
+                    <img src="event-1.jpg" alt="Fireside Chat Chemical Manufacturing">
+                </div>
+                <div class="event-info">
+                    <h4>ACMS: Indorama’s $50M Cost Take-Out in Action</h4>
+                    <p>
+                       At ACMS, our fireside conversation centered on real cost pressure in chemical operations, overtime creep, contractor reliance, and backlog-driven downtime. In collaboration with Indorama, we shared how a structured, AI-powered cost take-out program is driving a <strong>$50M run-rate cost take-out initiative</strong>, including $29M annual impact at Port Neches through contractor reduction and overtime discipline. <br>The discussion stayed grounded in plant-level execution — where margin protection actually happens.
+
+                    </p>
+                </div>
+            </div>
+
+            <div class="event-block reverse">
+                <div class="event-info">
+                    <h4>Unlocking Capacity Without New CapEx for a Global Food Packaging Manufacturer</h4>
+                    <p>
+                      In a recent customer conversation, one manufacturer shared how disciplined execution powered by Innovapptive, delivered measurable gains:
+                    </p>
+                    <ul style="margin-left: 20px;font-size: 1.15rem;">
+                        <li style="margin-top: 5px;"><strong>900 hours recovered</strong> in annual unplanned downtime</li>
+                        <li style="margin-top: 5px;"><strong>8–9% downtime reduction</strong> across thermoforming operations</li>
+                        <li style="margin-top: 5px;"><strong>2 production lines of capacity unlocked</strong> without new asset investment</li>
+                        <li style="margin-top: 5px;margin-bottom: 5px;"><strong>$10–16M in deferred capital spend</strong></li>
+                    </ul>
+                    <p>The lesson was clear: cost take-out is not a one-time program,  it’s the outcome of consistent, connected execution.</p>
+                </div>
+                <div class="event-image">
+                    <img src="event-2.jpg" style="height:350px;" alt="Collaboration with Indorama">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Webinar Section -->
+        <section class="webinar-section">
+            <h2 class="webinar-title">What Smart Manufacturing Really Looks Like</h2>
+
+            <h3 class="webinar-subtitle">Lessons from the Plant Floor</h3>
+            <p class="webinar-text">
+                In Q4, we sat down with <strong>Glenn Simmonds</strong>, Director of Reliability at
+                <strong>Sabert</strong>,
+                who spoke openly about what it's really like to keep operations running, amid workforce turnover,
+                aging assets, and rising tariffs & cost pressures. The discussion stayed grounded in lived experience:
+                what holds up on the shop floor, what quietly breaks down, and why execution—not ambition—is where
+                digital transformation efforts ultimately succeed or fail.
+            </p>
+
+            <div class="cta-container" style="text-align: left; margin-bottom: 0;">
+                <div class="cta-wrapper">
+                    <a href="#" class="cta-button">Watch Now</a>
+                </div>
+            </div>
+
+            <div class="webinar-image-container">
+                <img src="webinar.png" alt="Webinar: Smart Manufacturing 2025">
+                <img src="playbutton.png" alt="Play Webinar" class="webinar-play-btn">
+            </div>
+        </section>
+
+        <!-- Section 7: Report Section -->
+        <section class="report-section">
+            <div class="report-header">
+                <h2 class="report-title">$12M savings per $100M O&M cost</h2>
+                <h3 class="report-subtitle">Business Value of Connected Frontline Execution </h3>
+                <p class="report-intro">
+                    As a result of the conversations we’ve had with chemical industry leaders throughout the year, we put together a Business Value Impact Report focused on the chemical manufacturing industry. 
+                </p>
+            </div>
+
+            <div class="report-grid">
+                <div class="report-image">
+                    <img src="business (2).png" alt="Business Value Impact Report Cover">
+                </div>
+                <div class="report-details">
+                    <p class="report-body">
+                        As a result of the conversations we’ve had  with manufacturing industry leaders throughout the year, we put together a Business Value Impact Report focused on the chemical manufacturing industry. 
+                    </p>
+                     <p class="report-body">
+                       The analysis highlights how disconnected frontline execution contributes to hidden losses in availability, O&M costs, and compliance. The report demonstrates how a Connected Worker Platform helps close the last-mile execution gap, linking plant data and enterprise systems to guided frontline action. The result is not just efficiency gains, but sustained operational and financial impact.
+                    </p>
+                   
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Calculator Section -->
+        <section class="calc-section">
+            <div class="calc-grid">
+                <div class="calc-info">
+                    <h2 class="calc-title">Cost of Inaction Calculator</h2>
+                    <h3 class="calc-subtitle">Understanding the Value at Stake</h3>
+                    <p class="calc-body">
+                      As the new year begins, many organizations are reassessing where small execution gaps quietly turn into real financial impact. Delays, manual workarounds, and disconnected workflows add up, often unnoticed.
+                    </p>
+                    <p class="calc-body">
+                        Our Cost of Inaction Calculator helps make that impact visible, so teams can prioritize where execution improvements matter most.
+                    </p>
+                   
+                </div>
+                
+                <div class="calc-image">
+                    <img src="cost of inact.png" alt="Cost of Inaction Calculator">
+                </div>
+            </div>
+             <div class="cta-container" style="text-align: center; margin: 40px 0 0 0;">
+                        <div class="cta-wrapper">
+                            <a href="#" class="cta-button">Quantify the Gap</a>
+                        </div>
+                    </div>
+        </section>
+
+        <!-- Section 9: Outlook Section -->
+        <section class="outlook-section">
+            <div class="outlook-container">
+                <h2 class="outlook-title">Looking Ahead to 2026</h2>
+                <p class="outlook-text">
+                    As we close out 2025, we want to thank our customers, partners, and industry peers for the trust
+                    and collaboration that shaped this year. We look forward to continuing the journey together—building
+                    stronger execution, safer operations, and more resilient frontline teams in the year ahead.
+                </p>
+                <div class="outlook-signature">
+                    — The Innovapptive Team
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>
